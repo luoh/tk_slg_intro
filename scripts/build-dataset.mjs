@@ -83,8 +83,9 @@ const equipment = zb.details.map((e) => {
   };
 });
 
-writeFileSync("raw/data/clean.json", JSON.stringify({ generals, tactics, equipment }, null, 1));
-console.log("clean:", generals.length, "generals", tactics.length, "tactics", equipment.length, "equipment");
+const extra = JSON.parse(readFileSync("raw/data/extra-equipment.json", "utf8"));
+writeFileSync("raw/data/clean.json", JSON.stringify({ generals, tactics, equipment: [...equipment, ...extra] }, null, 1));
+console.log("clean:", generals.length, "generals", tactics.length, "tactics", equipment.length + extra.length, "equipment");
 
 // ---- 图片下载 ----
 const jobs = [];

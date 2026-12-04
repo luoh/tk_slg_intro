@@ -210,9 +210,11 @@ async function main() {
 
   const syncedAt = new Date().toISOString();
   await writeFile("raw/data/equipment.json", JSON.stringify({ syncedAt, list, details }, null, 1));
+  const extra = JSON.parse(await readFile("raw/data/extra-equipment.json", "utf8")) as EquipmentRow[];
+  const allRows = [...rows, ...extra];
   try {
     const clean = JSON.parse(await readFile("raw/data/clean.json", "utf8"));
-    clean.equipment = rows;
+    clean.equipment = allRows;
     await writeFile("raw/data/clean.json", JSON.stringify(clean, null, 1));
   } catch (error) {
     console.warn("未更新 clean.json：", error);
@@ -223,8 +225,8 @@ async function main() {
       {
         source: SOURCE,
         syncedAt,
-        count: rows.length,
-        items: rows.map((row) => ({
+        count: allRows.length,
+        items: allRows.map((row) => ({
           ...row,
           localIcon: `/images/equipment/${imageName(row.id)}.png`,
           localDetailImage: `/images/equipment-detail/${imageName(row.id)}.png`,
@@ -234,7 +236,7 @@ async function main() {
       2,
     ),
   );
-  console.log(`同步成功：${rows.length} 件装备，${syncedAt}`);
+  console.log(`同步成功：${rows.length} 件官方装备 + ${extra.length} 件补充装备，${syncedAt}`);
 }
 
 async function run() {
