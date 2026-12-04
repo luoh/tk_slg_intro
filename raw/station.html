@@ -1,0 +1,248 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head><meta wukong-verison="feature/5.4.4"><meta wukong-description="pk29赛季更新">
+	<script>
+		(function () {
+			var reg = /\/m\/?$/;
+			if (/(iPhone|iPad|iPod|iOS)/i.test(navigator.userAgent) || /(Android)/i.test(navigator.userAgent)) {
+				var getURLParameters = function (url, name) {
+					var params = {};
+					url.replace(/[?&]+([^=&]+)=([^&#]*)/gi, function (m, key, value) {
+						params[key.toLowerCase()] = value ? decodeURIComponent(value) : false;
+					});
+
+					return name ? params[name.toLowerCase()] : params;
+				};
+
+				if (getURLParameters(location.href, 'vmode') !== 'pc') {
+					if (!reg.test(location.href)) {
+						console.log(getURLParameters(location.href, 'tbid') && getURLParameters(location.href, 'rowid'))
+						if(getURLParameters(location.href, 'tbid') && getURLParameters(location.href, 'rowid')){
+							location.href = location.origin + '/m' + location.pathname + 'detail/?tbid=' + getURLParameters(location.href, 'tbid') + '&rowid=' + getURLParameters(location.href, 'rowid') + '&from=' + getURLParameters(location.href, 'from');
+						}else{
+							location.href = location.origin + '/m' + location.pathname;
+						}
+					}
+				}
+			}
+		})();
+
+	</script>
+	<script src="https://cdn-cn.lingxigames.com/xfu/lingxi/common/js/grey.js?a=1"></script>
+    <title>三国志・战略版</title>
+<meta name="keyword" content="三国志・战略版">
+<meta name="description" content="三国志・战略版">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="shortcut icon" href="https://cdn-cn.lingxigames.com/wukongbuild/prism-sgzzlb/1.0.0/test/static/images/favicon.ico" type="image/x-icon" />
+
+<script>
+    (function () {
+        var $jsIEU = document.createElement('script');
+        $jsIEU.type = 'text/javascript';
+        $jsIEU.src = 'https://cdn.aligames.com/ieu-log-sdk/common/sdk.js?v='+Math.ceil(new Date().getTime() / 1000 / 3600);
+        document.getElementsByTagName('head')[0].appendChild($jsIEU);
+        $jsIEU.onload = $jsIEU.onreadystatechange = function () {
+            initIeuLog({ bizCode: 's3' }, 'https://cn-zb-log-collector.aligames.com');
+        }
+    })();
+</script>
+
+<script>
+    !(function (c, b, d, a) {
+        c[a] || (c[a] = {}); c[a].config = { pid: "dsv9zcel92@22c0dea3ac0c813", appType: "web", imgUrl: "https://arms-retcode.aliyuncs.com/r.png?", sendResource: true, enableLinkTrace: true, behavior: true };
+        document.write('\x3Cscript type="text/javascript" crossorigin src="' + d + '">\x3C/script>');
+    })(window, document, "https://retcode.alicdn.com/retcode/bl.js", "__bl");
+</script>
+
+<link href="https://cdn-cn.lingxigames.com/wukongbuild/prism-sgzzlb/1.0.0/test/static/css/stationpc.6a8a69f5d92.css" rel="stylesheet"></head>
+
+<body>
+
+	<h1 style="display: none;">三国志・战略版</h1>
+
+	<div class="main" id="app" v-cloak>
+		<div class="header">
+			<Pagenav></Pagenav>
+		</div>
+		<div class="content">
+			<h2 class="title">资料库</h2>
+			<div class="station-contain ngast" data-ngast="module_station_click" data-ndesc="点击资料库模块">
+				<div class="menu">
+					<div class="menu-nav">
+						<span class="active ngast" data-ngast="wj_tab_btn" data-ndesc="点击切换到武将库" data-tbid="350659087930767364" data-id="350958444404029449,350958444404029450,350958444404029451,350958444404029452">武将库</span>
+						<span class="ngast" data-ngast="zf_tab_btn" data-ndesc="点击切换到战法库" data-tbid="350659307657771017" data-id="352052655832446980,352052655832446981">战法库</span>
+						<span class="ngast" data-ngast="zb_tab_btn" data-ndesc="点击切换到装备库" data-tbid="350659411548294145" data-id="352054216407136265,352054216407136266,352054216407136267,352054216407136268">装备库</span>
+						<span class="ngast" data-ngast="bz_tab_btn" data-ndesc="点击切换到兵种库" data-tbid="553976671589912577" data-id="553977003162226697,553977003162226698,553977003162226699">兵种库</span>
+					</div>
+					<div class="menu-content">
+						<div class="menu-box">
+							<div class="menu-item wjk">
+								<div class="menu-list">
+									<span>阵营</span>
+									<ul>
+										<li data-tbid="350659087930767364" data-id="350958444404029449,350958444404029450,350958444404029451,350958444404029452">全部</li>
+										<li data-tbid="350659087930767364" data-id="350958444404029449">魏</li>
+										<li data-tbid="350659087930767364" data-id="350958444404029450">蜀</li>
+										<li data-tbid="350659087930767364" data-id="350958444404029451">吴</li>
+										<li data-tbid="350659087930767364" data-id="350958444404029452">群</li>
+									</ul>
+								</div>
+								<div class="menu-list">
+									<span>星级</span>
+									<ul>
+										<li data-tbid="350659087930767364" data-id="350958444399835141,350958444399835142,350958444399835143">全部</li>
+										<!-- <li data-tbid="350659087930767364" data-id="350958444399835141" class="star-level-3"></li> -->
+										<!-- <li data-tbid="350659087930767364" data-id="350958444399835142" class="star-level-4"></li> -->
+										<li data-tbid="350659087930767364" data-id="350958444399835143"
+											class="star-level-5"></li>
+									</ul>
+								</div>
+								<div class="menu-list">
+									<span>统御</span>
+									<ul>
+										<li data-tbid="350659087930767364" data-id="350958444412418055,350958444412418056,350958444412418057,350958444412418058,350958444412418059">全部</li>
+										<li data-tbid="350659087930767364" data-id="350958444412418055">3</li>
+										<li data-tbid="350659087930767364" data-id="350958444412418056">4</li>
+										<li data-tbid="350659087930767364" data-id="350958444412418057">5</li>
+										<li data-tbid="350659087930767364" data-id="350958444412418058">6</li>
+										<li data-tbid="350659087930767364" data-id="350958444412418059">7</li>
+									</ul>
+								</div>
+								<div class="menu-list wjbq">
+									<span>武将标签</span>
+									<ul>
+										<li data-tbid="350659087930767364" data-id="350958444404029449,350958444404029450,350958444404029451,350958444404029452">全部</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249865">盾</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249866">辅</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249867">黄</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249868">兼</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249869">控</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249870">蛮</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249871">魅</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249872">谋</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249873">武</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249874">医</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249875">战</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249876">政</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249877">卒</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249878">仙</li>
+										<li data-tbid="350659087930767364" data-id="358567365744249879">纪</li>
+									</ul>
+								</div>
+							</div>
+							<div class="menu-item zfk">
+								<div class="menu-list">
+									<span>战法类型</span>
+									<ul>
+										<li data-tbid="350659307657771017" data-id="352052655832446980,352052655832446981">全部</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864069">指挥</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864070">主动</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864071">突击</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864072">被动</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864073">内政</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864074">战前</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864075">普攻</li>
+										<li data-tbid="350659307657771017" data-id="352052655819864077">阵法</li>
+									</ul>
+								</div>
+								<div class="menu-list">
+									<span>战法品质</span>
+									<ul>
+										<li data-tbid="350659307657771017" data-id="352052655832446980,352052655832446981">全部</li>
+										<li data-tbid="350659307657771017" data-id="352052655828252673">S</li>
+										<li data-tbid="350659307657771017" data-id="352052655828252674">A</li>
+										<li data-tbid="350659307657771017" data-id="352052655828252675">B</li>
+									</ul>
+								</div>
+								<div class="menu-list">
+									<span>战法来源</span>
+									<ul>
+										<li data-tbid="350659307657771017" data-id="352052655832446980,352052655832446981">全部</li>
+										<li data-tbid="350659307657771017" data-id="352052655832446980">自带战法</li>
+										<li data-tbid="350659307657771017" data-id="352052655832446981">传承战法</li>
+									</ul>
+								</div>
+							</div>
+							<div class="menu-item zbk">
+								<div class="menu-list">
+									<span>装备品质</span>
+									<ul>
+										<li data-tbid="350659411548294145" data-id="352054216407136265,352054216407136266,352054216407136267,352054216407136268">全部</li>
+										<li data-tbid="350659411548294145" data-id="352054216398747656">凡品</li>
+										<li data-tbid="350659411548294145" data-id="352054216398747657">精良</li>
+										<li data-tbid="350659411548294145" data-id="352054216398747658">上品</li>
+										<li data-tbid="350659411548294145" data-id="352054216398747659">珍品</li>
+									</ul>
+								</div>
+								<div class="menu-list">
+									<span>装备类型</span>
+									<ul>
+										<li data-tbid="350659411548294145" data-id="352054216407136265,352054216407136266,352054216407136267,352054216407136268">全部</li>
+										<li data-tbid="350659411548294145" data-id="352054216407136265">武器</li>
+										<li data-tbid="350659411548294145" data-id="352054216407136266">防具</li>
+										<li data-tbid="350659411548294145" data-id="352054216407136267">坐骑</li>
+										<li data-tbid="350659411548294145" data-id="352054216407136268">宝物</li>
+									</ul>
+								</div>
+							</div>
+							<div class="menu-item bzk">
+								<div class="menu-list">
+									<span>兵种限制</span>
+									<ul>
+										<li data-tbid="553976671589912577" data-id="553977003162226697,553977003162226698,553977003162226699">全部</li>
+										<li data-tbid="553976671589912577" data-id="553977003132866568">骑兵</li>
+										<li data-tbid="553976671589912577" data-id="554017620569384455">盾兵</li>
+										<li data-tbid="553976671589912577" data-id="554017620569384456">弓兵</li>
+										<li data-tbid="553976671589912577" data-id="554017620569384457">枪兵</li>
+									</ul>
+								</div>
+								<div class="menu-list">
+									<span>战法来源</span>
+									<ul>
+										<li data-tbid="553976671589912577" data-id="553977003162226697,553977003162226698,553977003162226699">全部</li>
+										<li data-tbid="553976671589912577" data-id="553977003162226697">自带战法</li>
+										<!-- <li data-tbid="553976671589912577" data-id="553977003162226698">传承战法</li> -->
+										<li data-tbid="553976671589912577" data-id="553977003162226699">事件战法</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="detail">
+					<div class="detail-list-box">
+						<ul class="detail-list clearfix">
+							<div class="detail-box" style="display: block;">
+
+							</div>
+						</ul>
+						<div class="pager clearfix">
+							<div class="pagination">
+								<ul class="pagination-content">
+									<!-- <li class="pagination-btn">
+                                        <a href="javascript:;" title="">
+                                            <span>111</span>
+                                        </a>
+                                    </li> -->
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="detail-box">
+
+					</div>
+				</div>
+			</div>
+		</div>
+		<Foot></Foot>
+		<Pop></Pop>
+	</div>
+	<script src="https://gw.alipayobjects.com/os/antv/pkg/_antv.g2-3.5.1/dist/g2.min.js"></script>
+	<script src="https://gw.alipayobjects.com/os/antv/pkg/_antv.data-set-0.10.1/dist/data-set.min.js"></script>
+<script type="text/javascript" src="https://cdn-cn.lingxigames.com/wukongbuild/prism-sgzzlb/1.0.0/test/static/js/stationpc.f71070df.js"></script></body>
+
+</html>

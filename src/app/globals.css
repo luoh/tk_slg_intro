@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-noto), "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-display: var(--font-grotesk), "Space Grotesk", "Noto Sans SC", sans-serif;
+
+  --color-paper: #f5f0e4;
+  --color-paper-deep: #ece3cf;
+  --color-card: #fdfbf4;
+  --color-ink: #23201b;
+  --color-ink-soft: #5d5648;
+  --color-ink-faint: #948a77;
+  --color-line: #e2d8c2;
+  --color-line-strong: #cdbfa2;
+
+  --color-cinnabar: #b5432c;
+  --color-cinnabar-deep: #93301d;
+  --color-bronze: #a0762f;
+  --color-bronze-soft: #c89a55;
+  --color-leaf: #4f7a52;
+  --color-lake: #47698a;
+  --color-clay: #8a6d4c;
+  --color-slate2: #6f87a0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-feature-settings: "tnum";
+}
+
+/* 纸张纹理：极淡的纤维噪点 */
+.paper-texture {
+  background-image:
+    radial-gradient(rgba(160, 118, 47, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(35, 32, 27, 0.035) 1px, transparent 1px);
+  background-size: 22px 22px, 34px 34px;
+  background-position: 0 0, 11px 11px;
+}
+
+.ink-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  box-shadow: 0 1px 2px rgba(60, 48, 28, 0.05), 0 6px 18px -12px rgba(60, 48, 28, 0.25);
+}
+
+.book-spine::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--color-cinnabar), var(--color-bronze));
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.3s ease both; }
+
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.bar-grow {
+  transform-origin: left center;
+  animation: bar-grow 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+::selection {
+  background: rgba(181, 67, 44, 0.22);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
