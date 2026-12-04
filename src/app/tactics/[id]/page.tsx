@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { eq } from "drizzle-orm";
 import { db } from "@/db";
 import { generals, tactics } from "@/db/schema";
-import { localTacticIcon, formatSeason } from "@/lib/types";
+import { localTacticIcon, localIcon, formatSeason } from "@/lib/types";
 import { QualityBadge, TacticTypeBadge } from "@/components/badges";
 import { IconArrowLeft, IconScroll } from "@/components/icons";
 
@@ -79,7 +79,7 @@ export default async function TacticDetailPage({ params }: { params: Promise<{ i
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`/images/icons/${general.id}.png`}
+                src={localIcon(general.id)}
                 alt={general.name}
                 className="size-10 rounded-md border border-line object-cover"
               />

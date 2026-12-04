@@ -158,6 +158,8 @@ async function main() {
     mkdir("public/images/equipment", { recursive: true }),
     mkdir("public/images/equipment-detail", { recursive: true }),
   ]);
+  const slugs = JSON.parse(await readFile("src/lib/image-slugs.json", "utf8")) as Record<string, Record<string, string>>;
+  const imageName = (id: string) => slugs.equipment?.[id] ?? id;
   let previous = new Map<string, RawItem>();
   try {
     const data = JSON.parse(await readFile("raw/data/equipment.json", "utf8")) as { details: RawItem[] };
@@ -174,12 +176,12 @@ async function main() {
     const old = previous.get(row.priRowId)?.details;
     const d = row.details;
     const listImage = await downloadImage(
-      `public/images/equipment/${row.priRowId}.png`,
+      `public/images/equipment/${imageName(row.priRowId)}.png`,
       [d.PCicon, d["移动icon"], d["PC图标"], d["移动图标"]].filter(Boolean),
       Boolean(old && old.PCicon === d.PCicon),
     );
     const detailImage = await downloadImage(
-      `public/images/equipment-detail/${row.priRowId}.png`,
+      `public/images/equipment-detail/${imageName(row.priRowId)}.png`,
       [d["PC图标"], d["移动图标"], d.PCicon, d["移动icon"]].filter(Boolean),
       Boolean(old && old["PC图标"] === d["PC图标"]),
     );
@@ -224,8 +226,8 @@ async function main() {
         count: rows.length,
         items: rows.map((row) => ({
           ...row,
-          localIcon: `/images/equipment/${row.id}.png`,
-          localDetailImage: `/images/equipment-detail/${row.id}.png`,
+          localIcon: `/images/equipment/${imageName(row.id)}.png`,
+          localDetailImage: `/images/equipment-detail/${imageName(row.id)}.png`,
         })),
       },
       null,

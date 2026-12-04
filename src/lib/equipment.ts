@@ -1,3 +1,5 @@
+import { imageName } from "./types";
+
 export const EQUIPMENT_SLOTS = ["武器", "防具", "坐骑", "宝物"] as const;
 
 export const EQUIPMENT_SLOT_TONES: Record<string, string> = {
@@ -13,5 +15,5 @@ export function splitEquipmentSkills(value: string): string[] {
 }
 
 export function localEquipmentDetailImage(id: string): string {
-  return `/images/equipment-detail/${id}.png`;
+  return `/images/equipment-detail/${imageName("equipment", id)}.png`;
 }

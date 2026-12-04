@@ -5,6 +5,8 @@ const wg = JSON.parse(readFileSync("raw/data/generals.json", "utf8"));
 const zf = JSON.parse(readFileSync("raw/data/tactics.json", "utf8"));
 const zb = JSON.parse(readFileSync("raw/data/equipment.json", "utf8"));
 
+const slugs = JSON.parse(readFileSync("src/lib/image-slugs.json", "utf8"));
+const imageName = (kind, id) => slugs[kind][id] || id;
 const img = (d, ...keys) => keys.map((k) => d[k]).find((v) => v && /^https?:/.test(v));
 const num = (v) => {
   const n = parseInt(v, 10);
@@ -87,11 +89,11 @@ console.log("clean:", generals.length, "generals", tactics.length, "tactics", eq
 // ---- 图片下载 ----
 const jobs = [];
 for (const g of generals) {
-  if (g.portraitUrl) jobs.push([g.portraitUrl, `public/images/portraits/${g.id}.png`]);
-  if (g.iconUrl) jobs.push([g.iconUrl, `public/images/icons/${g.id}.png`]);
+  if (g.portraitUrl) jobs.push([g.portraitUrl, `public/images/portraits/${imageName("generals", g.id)}.png`]);
+  if (g.iconUrl) jobs.push([g.iconUrl, `public/images/icons/${imageName("generals", g.id)}.png`]);
 }
-for (const t of tactics) if (t.iconUrl) jobs.push([t.iconUrl, `public/images/tactics/${t.id}.png`]);
-for (const e of equipment) if (e.iconUrl) jobs.push([e.iconUrl, `public/images/equipment/${e.id}.png`]);
+for (const t of tactics) if (t.iconUrl) jobs.push([t.iconUrl, `public/images/tactics/${imageName("tactics", t.id)}.png`]);
+for (const e of equipment) if (e.iconUrl) jobs.push([e.iconUrl, `public/images/equipment/${imageName("equipment", e.id)}.png`]);
 
 mkdirSync("public/images/portraits", { recursive: true });
 mkdirSync("public/images/icons", { recursive: true });

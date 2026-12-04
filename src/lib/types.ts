@@ -1,3 +1,8 @@
+import imageSlugs from "./image-slugs.json";
+
+const slugs = imageSlugs as Record<"generals" | "tactics" | "equipment", Record<string, string>>;
+export const imageName = (kind: keyof typeof slugs, id: string) => slugs[kind][id] ?? id;
+
 export type General = {
   id: string;
   name: string;
@@ -65,10 +70,10 @@ export type SeasonRow = {
   orderIndex: number;
 };
 
-export const localPortrait = (id: string) => `/images/portraits/${id}.png`;
-export const localIcon = (id: string) => `/images/icons/${id}.png`;
-export const localTacticIcon = (id: string) => `/images/tactics/${id}.png`;
-export const localEquipmentIcon = (id: string) => `/images/equipment/${id}.png`;
+export const localPortrait = (id: string) => `/images/portraits/${imageName("generals", id)}.png`;
+export const localIcon = (id: string) => `/images/icons/${imageName("generals", id)}.png`;
+export const localTacticIcon = (id: string) => `/images/tactics/${imageName("tactics", id)}.png`;
+export const localEquipmentIcon = (id: string) => `/images/equipment/${imageName("equipment", id)}.png`;
 
 export function formatSeason(s: string) {
   if (!s) return "";

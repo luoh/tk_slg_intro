@@ -13,8 +13,8 @@
       "exclusiveSkillDesc": "武圣：青龙偃月刀专属，关羽装备时，自带战法发动率增加5%/龙骧：青龙偃月刀专属，关兴装备时，标记首次对我军主将造成伤害的目标，自身对该目标造成伤害提高10%",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559754003969757188.png",
-      "localIcon": "/images/equipment/352119584689502208.png",
-      "localDetailImage": "/images/equipment-detail/352119584689502208.png"
+      "localIcon": "/images/equipment/qing_long_yan_yue_dao.png",
+      "localDetailImage": "/images/equipment-detail/qing_long_yan_yue_dao.png"
     },
     {
       "id": "357900958719265795",
@@ -26,8 +26,8 @@
       "exclusiveSkillDesc": "七星宝刀专属，提高1.5%主动战法发动几率",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559754391926099975.png",
-      "localIcon": "/images/equipment/357900958719265795.png",
-      "localDetailImage": "/images/equipment-detail/357900958719265795.png"
+      "localIcon": "/images/equipment/qi_xing_bao_dao.png",
+      "localDetailImage": "/images/equipment-detail/qi_xing_bao_dao.png"
     },
     {
       "id": "357900958752820232",
@@ -39,8 +39,8 @@
       "exclusiveSkillDesc": "倚天剑专属，曹操装备时，战斗首回合我军群体（2-3人）行动前获得洞察状态，行动后洞察消失。",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559754634728072710.png",
-      "localIcon": "/images/equipment/357900958752820232.png",
-      "localDetailImage": "/images/equipment-detail/357900958752820232.png"
+      "localIcon": "/images/equipment/yi_tian_jian.png",
+      "localDetailImage": "/images/equipment-detail/yi_tian_jian.png"
     },
     {
       "id": "357900958786374662",
@@ -52,8 +52,8 @@
       "exclusiveSkillDesc": "青釭剑专属，赵云装备时，提高自身5%会心几率（触发时兵刃伤害提高100%）",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559754792853333509.png",
-      "localIcon": "/images/equipment/357900958786374662.png",
-      "localDetailImage": "/images/equipment-detail/357900958786374662.png"
+      "localIcon": "/images/equipment/qing_gang_jian.png",
+      "localDetailImage": "/images/equipment-detail/qing_gang_jian.png"
     },
     {
       "id": "357900958815734784",
@@ -65,8 +65,8 @@
       "exclusiveSkillDesc": "雌雄双股剑专属，刘备装备时，战斗中普通攻击有12%概率使目标缴械（无法进行普通攻击），持续1回合",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559754929159824900.png",
-      "localIcon": "/images/equipment/357900958815734784.png",
-      "localDetailImage": "/images/equipment-detail/357900958815734784.png"
+      "localIcon": "/images/equipment/ci_xiong_shuang_gu_jian.png",
+      "localDetailImage": "/images/equipment-detail/ci_xiong_shuang_gu_jian.png"
     },
     {
       "id": "357900958849289220",
@@ -78,8 +78,8 @@
       "exclusiveSkillDesc": "古锭刀专属，孙坚、孙策、孙权装备时，战斗首回合自己获得70%群攻（普通攻击时对目标同部队其他武将造成伤害）",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559755138661115400.png",
-      "localIcon": "/images/equipment/357900958849289220.png",
-      "localDetailImage": "/images/equipment-detail/357900958849289220.png"
+      "localIcon": "/images/equipment/gu_ding_dao.png",
+      "localDetailImage": "/images/equipment-detail/gu_ding_dao.png"
     },
     {
       "id": "357900958912203778",
@@ -91,8 +91,8 @@
       "exclusiveSkillDesc": "雄烈：丈八蛇矛专属，张飞装备时，战斗前2回合自身获得破阵状态（造成伤害时无视目标的统率和智力）/虎峙：丈八蛇矛专属，张苞装备时，首回合提高自带战法15%发动率",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559755257317975560.png",
-      "localIcon": "/images/equipment/357900958912203778.png",
-      "localDetailImage": "/images/equipment-detail/357900958912203778.png"
+      "localIcon": "/images/equipment/zhang_ba_she_mao.png",
+      "localDetailImage": "/images/equipment-detail/zhang_ba_she_mao.png"
     },
     {
       "id": "357900958941563904",
@@ -104,8 +104,8 @@
       "exclusiveSkillDesc": "方天画戟专属，吕布装备时，战斗首回合自己获得连击状态",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559755372392900103.png",
-      "localIcon": "/images/equipment/357900958941563904.png",
-      "localDetailImage": "/images/equipment-detail/357900958941563904.png"
+      "localIcon": "/images/equipment/fang_tian_hua_ji.png",
+      "localDetailImage": "/images/equipment-detail/fang_tian_hua_ji.png"
     },
     {
       "id": "357900958975118338",
@@ -117,8 +117,8 @@
       "exclusiveSkillDesc": "无",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559755474870226950.png",
-      "localIcon": "/images/equipment/357900958975118338.png",
-      "localDetailImage": "/images/equipment-detail/357900958975118338.png"
+      "localIcon": "/images/equipment/shuang_tie_ji.png",
+      "localDetailImage": "/images/equipment-detail/shuang_tie_ji.png"
     },
     {
       "id": "357900959008672770",
@@ -130,8 +130,8 @@
       "exclusiveSkillDesc": "养由基弓专属，黄忠装备时，战斗前2回合自己获得必中状态（无视规避状态命中目标）",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2021/3/25/559755600261047812.png",
-      "localIcon": "/images/equipment/357900959008672770.png",
-      "localDetailImage": "/images/equipment-detail/357900959008672770.png"
+      "localIcon": "/images/equipment/yang_you_ji_gong.png",
+      "localDetailImage": "/images/equipment-detail/yang_you_ji_gong.png"
     },
     {
       "id": "366954280422225924",
@@ -143,8 +143,8 @@
       "exclusiveSkillDesc": "金丝软甲专属，战斗首回合自己获得1次抵御",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955131813219332.png",
-      "localIcon": "/images/equipment/366954280422225924.png",
-      "localDetailImage": "/images/equipment-detail/366954280422225924.png"
+      "localIcon": "/images/equipment/jin_si_ruan_jia.png",
+      "localDetailImage": "/images/equipment-detail/jin_si_ruan_jia.png"
     },
     {
       "id": "366954280451586055",
@@ -156,8 +156,8 @@
       "exclusiveSkillDesc": "玄铁连环甲专属，战斗首回合自己获得反击效果（伤害率125%），该效果最多生效2次。",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955127283371008.png",
-      "localIcon": "/images/equipment/366954280451586055.png",
-      "localDetailImage": "/images/equipment-detail/366954280451586055.png"
+      "localIcon": "/images/equipment/xuan_tie_lian_huan_jia.png",
+      "localDetailImage": "/images/equipment-detail/xuan_tie_lian_huan_jia.png"
     },
     {
       "id": "366954280480946177",
@@ -169,8 +169,8 @@
       "exclusiveSkillDesc": "八宝夜明铠专属，战斗首回合自己会援助所有友军",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955128415833093.png",
-      "localIcon": "/images/equipment/366954280480946177.png",
-      "localDetailImage": "/images/equipment-detail/366954280480946177.png"
+      "localIcon": "/images/equipment/ba_bao_ye_ming_kai.png",
+      "localDetailImage": "/images/equipment-detail/ba_bao_ye_ming_kai.png"
     },
     {
       "id": "366954280510306309",
@@ -182,8 +182,8 @@
       "exclusiveSkillDesc": "紫金狻猊甲专属，自身兵力首次低于70%时，使自己获得9%倒戈（造成兵刃伤害时，恢复自身基于伤害量的一定兵力），持续2回合",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955129313414147.png",
-      "localIcon": "/images/equipment/366954280510306309.png",
-      "localDetailImage": "/images/equipment-detail/366954280510306309.png"
+      "localIcon": "/images/equipment/zi_jin_suan_ni_jia.png",
+      "localDetailImage": "/images/equipment-detail/zi_jin_suan_ni_jia.png"
     },
     {
       "id": "366954280539666436",
@@ -195,8 +195,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955131590921224.png",
-      "localIcon": "/images/equipment/366954280539666436.png",
-      "localDetailImage": "/images/equipment-detail/366954280539666436.png"
+      "localIcon": "/images/equipment/shou_mian_lian_huan_kai.png",
+      "localDetailImage": "/images/equipment-detail/shou_mian_lian_huan_kai.png"
     },
     {
       "id": "366954280569026563",
@@ -208,8 +208,8 @@
       "exclusiveSkillDesc": "凤翅黄金甲专属，受到谋略伤害时，有4%几率免疫此次伤害",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955130890472453.png",
-      "localIcon": "/images/equipment/366954280569026563.png",
-      "localDetailImage": "/images/equipment-detail/366954280569026563.png"
+      "localIcon": "/images/equipment/feng_chi_huang_jin_jia.png",
+      "localDetailImage": "/images/equipment-detail/feng_chi_huang_jin_jia.png"
     },
     {
       "id": "366954280598386688",
@@ -221,8 +221,8 @@
       "exclusiveSkillDesc": "吞天麒麟甲专属，提高5%统率",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955128864623620.png",
-      "localIcon": "/images/equipment/366954280598386688.png",
-      "localDetailImage": "/images/equipment-detail/366954280598386688.png"
+      "localIcon": "/images/equipment/tun_tian_qi_lin_jia.png",
+      "localDetailImage": "/images/equipment-detail/tun_tian_qi_lin_jia.png"
     },
     {
       "id": "366954280627746819",
@@ -234,8 +234,8 @@
       "exclusiveSkillDesc": "亮金龙鳞甲专属，受到伤害时，有3%几率获得10%会心，持续2回合，可叠加2次",
       "normalSkills": "祝福 荆棘 刚毅 躲闪 精神 忍让 沉重",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955126809414658.png",
-      "localIcon": "/images/equipment/366954280627746819.png",
-      "localDetailImage": "/images/equipment-detail/366954280627746819.png"
+      "localIcon": "/images/equipment/liang_jin_long_lin_jia.png",
+      "localDetailImage": "/images/equipment-detail/liang_jin_long_lin_jia.png"
     },
     {
       "id": "366954280652912647",
@@ -247,8 +247,8 @@
       "exclusiveSkillDesc": "的卢专属，战斗前2回合自己获得25点统率",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955132492696585.png",
-      "localIcon": "/images/equipment/366954280652912647.png",
-      "localDetailImage": "/images/equipment-detail/366954280652912647.png"
+      "localIcon": "/images/equipment/de_lu.png",
+      "localDetailImage": "/images/equipment-detail/de_lu.png"
     },
     {
       "id": "366954280682272775",
@@ -260,8 +260,8 @@
       "exclusiveSkillDesc": "爪黄飞电专属，战斗前2回合自己获得25点智力",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955131133742084.png",
-      "localIcon": "/images/equipment/366954280682272775.png",
-      "localDetailImage": "/images/equipment-detail/366954280682272775.png"
+      "localIcon": "/images/equipment/zhua_huang_fei_dian.png",
+      "localDetailImage": "/images/equipment-detail/zhua_huang_fei_dian.png"
     },
     {
       "id": "366954280711632904",
@@ -273,8 +273,8 @@
       "exclusiveSkillDesc": "绝影专属，战斗前2回合自己获得25点武力",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955127052684294.png",
-      "localIcon": "/images/equipment/366954280711632904.png",
-      "localDetailImage": "/images/equipment-detail/366954280711632904.png"
+      "localIcon": "/images/equipment/jue_ying.png",
+      "localDetailImage": "/images/equipment-detail/jue_ying.png"
     },
     {
       "id": "366954280736798727",
@@ -286,8 +286,8 @@
       "exclusiveSkillDesc": "赤兔专属，战斗前2回合自己获得25点速度",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955128193534982.png",
-      "localIcon": "/images/equipment/366954280736798727.png",
-      "localDetailImage": "/images/equipment-detail/366954280736798727.png"
+      "localIcon": "/images/equipment/chi_tu.png",
+      "localDetailImage": "/images/equipment-detail/chi_tu.png"
     },
     {
       "id": "366954280766158855",
@@ -299,8 +299,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955129531517952.png",
-      "localIcon": "/images/equipment/366954280766158855.png",
-      "localDetailImage": "/images/equipment-detail/366954280766158855.png"
+      "localIcon": "/images/equipment/bai_hu.png",
+      "localDetailImage": "/images/equipment-detail/bai_hu.png"
     },
     {
       "id": "366954280795518979",
@@ -312,8 +312,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955127962848260.png",
-      "localIcon": "/images/equipment/366954280795518979.png",
-      "localDetailImage": "/images/equipment-detail/366954280795518979.png"
+      "localIcon": "/images/equipment/juan_mao_chi_tu_ma.png",
+      "localDetailImage": "/images/equipment-detail/juan_mao_chi_tu_ma.png"
     },
     {
       "id": "366954280824879106",
@@ -325,8 +325,8 @@
       "exclusiveSkillDesc": "乌云踏雪专属，张飞携带时，第4回合行动前有50%的几率使敌军群体（1-2人）陷入缴械状态，无法进行普通攻击，持续1回合",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955130206800904.png",
-      "localIcon": "/images/equipment/366954280824879106.png",
-      "localDetailImage": "/images/equipment-detail/366954280824879106.png"
+      "localIcon": "/images/equipment/wu_yun_ta_xue.png",
+      "localDetailImage": "/images/equipment-detail/wu_yun_ta_xue.png"
     },
     {
       "id": "366954280854239240",
@@ -338,8 +338,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955128638131209.png",
-      "localIcon": "/images/equipment/366954280854239240.png",
-      "localDetailImage": "/images/equipment-detail/366954280854239240.png"
+      "localIcon": "/images/equipment/zhui_dian.png",
+      "localDetailImage": "/images/equipment-detail/zhui_dian.png"
     },
     {
       "id": "366954280883599362",
@@ -351,8 +351,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955124825508867.png",
-      "localIcon": "/images/equipment/366954280883599362.png",
-      "localDetailImage": "/images/equipment-detail/366954280883599362.png"
+      "localIcon": "/images/equipment/wu_zhui.png",
+      "localDetailImage": "/images/equipment-detail/wu_zhui.png"
     },
     {
       "id": "366954280908765185",
@@ -364,8 +364,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955125655981059.png",
-      "localIcon": "/images/equipment/366954280908765185.png",
-      "localDetailImage": "/images/equipment-detail/366954280908765185.png"
+      "localIcon": "/images/equipment/nie_jing.png",
+      "localDetailImage": "/images/equipment-detail/nie_jing.png"
     },
     {
       "id": "366954280938125320",
@@ -377,8 +377,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "迅疾 忠诚 冲阵 踩踏 嘶风 雄姿 倔强",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955130663980032.png",
-      "localIcon": "/images/equipment/366954280938125320.png",
-      "localDetailImage": "/images/equipment-detail/366954280938125320.png"
+      "localIcon": "/images/equipment/fan_yu.png",
+      "localDetailImage": "/images/equipment-detail/fan_yu.png"
     },
     {
       "id": "366954280967485448",
@@ -390,8 +390,8 @@
       "exclusiveSkillDesc": "孙子兵法专属，战斗第3回合开始时，对敌军单体造成计穷（无法发动主动战法）效果，持续1回合",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955129749621761.png",
-      "localIcon": "/images/equipment/366954280967485448.png",
-      "localDetailImage": "/images/equipment-detail/366954280967485448.png"
+      "localIcon": "/images/equipment/sun_zi_bing_fa.png",
+      "localDetailImage": "/images/equipment-detail/sun_zi_bing_fa.png"
     },
     {
       "id": "366954280996845569",
@@ -403,8 +403,8 @@
       "exclusiveSkillDesc": "孟德新书专属，战斗第3回合开始时，对敌军单体造成混乱（攻击和战法无差别选择目标）效果，持续1回合",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955129091116039.png",
-      "localIcon": "/images/equipment/366954280996845569.png",
-      "localDetailImage": "/images/equipment-detail/366954280996845569.png"
+      "localIcon": "/images/equipment/meng_de_xin_shu.png",
+      "localDetailImage": "/images/equipment-detail/meng_de_xin_shu.png"
     },
     {
       "id": "366954281026205702",
@@ -416,8 +416,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955132769520640.png",
-      "localIcon": "/images/equipment/366954281026205702.png",
-      "localDetailImage": "/images/equipment-detail/366954281026205702.png"
+      "localIcon": "/images/equipment/zhan_guo_ce.png",
+      "localDetailImage": "/images/equipment-detail/zhan_guo_ce.png"
     },
     {
       "id": "366954281051371525",
@@ -429,8 +429,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955126578727937.png",
-      "localIcon": "/images/equipment/366954281051371525.png",
-      "localDetailImage": "/images/equipment-detail/366954281051371525.png"
+      "localIcon": "/images/equipment/shi_ji.png",
+      "localDetailImage": "/images/equipment-detail/shi_ji.png"
     },
     {
       "id": "366954281080731655",
@@ -442,8 +442,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识/幸运/好学/刚体/暴躁/祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955127509863430.png",
-      "localIcon": "/images/equipment/366954281080731655.png",
-      "localDetailImage": "/images/equipment-detail/366954281080731655.png"
+      "localIcon": "/images/equipment/yi_jing.png",
+      "localDetailImage": "/images/equipment-detail/yi_jing.png"
     },
     {
       "id": "366954281110091780",
@@ -455,8 +455,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955130437487617.png",
-      "localIcon": "/images/equipment/366954281110091780.png",
-      "localDetailImage": "/images/equipment-detail/366954281110091780.png"
+      "localIcon": "/images/equipment/zhuang_zi.png",
+      "localDetailImage": "/images/equipment-detail/zhuang_zi.png"
     },
     {
       "id": "366954281135257606",
@@ -468,8 +468,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955126343846919.png",
-      "localIcon": "/images/equipment/366954281135257606.png",
-      "localDetailImage": "/images/equipment-detail/366954281135257606.png"
+      "localIcon": "/images/equipment/shi_jing.png",
+      "localDetailImage": "/images/equipment-detail/shi_jing.png"
     },
     {
       "id": "366954281164617734",
@@ -481,8 +481,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955133247671301.png",
-      "localIcon": "/images/equipment/366954281164617734.png",
-      "localDetailImage": "/images/equipment-detail/366954281164617734.png"
+      "localIcon": "/images/equipment/li_ji.png",
+      "localDetailImage": "/images/equipment-detail/li_ji.png"
     },
     {
       "id": "366954281193977862",
@@ -494,8 +494,8 @@
       "exclusiveSkillDesc": "长健：青囊书专属，战斗首回合，己方全体获得急救效果，每次受到伤害时恢复一定兵力（治疗率10%，受智力影响）/济世：青囊书专属，华佗携带时，自带战法施加目标数量20%概率变为我军全体",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955129980308480.png",
-      "localIcon": "/images/equipment/366954281193977862.png",
-      "localDetailImage": "/images/equipment-detail/366954281193977862.png"
+      "localIcon": "/images/equipment/qing_nang_shu.png",
+      "localDetailImage": "/images/equipment-detail/qing_nang_shu.png"
     },
     {
       "id": "366954281223337984",
@@ -507,8 +507,8 @@
       "exclusiveSkillDesc": "太平清领道专属，于吉携带时，兴云布雨的持续回合增加1-2回合",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955125391739912.png",
-      "localIcon": "/images/equipment/366954281223337984.png",
-      "localDetailImage": "/images/equipment-detail/366954281223337984.png"
+      "localIcon": "/images/equipment/tai_ping_qing_ling_dao.png",
+      "localDetailImage": "/images/equipment-detail/tai_ping_qing_ling_dao.png"
     },
     {
       "id": "366954281252698114",
@@ -520,8 +520,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955125878279175.png",
-      "localIcon": "/images/equipment/366954281252698114.png",
-      "localDetailImage": "/images/equipment-detail/366954281252698114.png"
+      "localIcon": "/images/equipment/shang_han_za_bing_lun.png",
+      "localDetailImage": "/images/equipment-detail/shang_han_za_bing_lun.png"
     },
     {
       "id": "366954281277863939",
@@ -533,8 +533,8 @@
       "exclusiveSkillDesc": "遁甲天书专属，我方仙人获得金丹秘术的规避时，额外获得10%规避",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955127740550146.png",
-      "localIcon": "/images/equipment/366954281277863939.png",
-      "localDetailImage": "/images/equipment-detail/366954281277863939.png"
+      "localIcon": "/images/equipment/dun_jia_tian_shu.png",
+      "localDetailImage": "/images/equipment-detail/dun_jia_tian_shu.png"
     },
     {
       "id": "366954281307224068",
@@ -546,8 +546,8 @@
       "exclusiveSkillDesc": "太平要术专属，张角携带时，我方黄巾军和仙人统率属性会增加自身智力属性的6%",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955131360234502.png",
-      "localIcon": "/images/equipment/366954281307224068.png",
-      "localDetailImage": "/images/equipment-detail/366954281307224068.png"
+      "localIcon": "/images/equipment/tai_ping_yao_shu.png",
+      "localDetailImage": "/images/equipment-detail/tai_ping_yao_shu.png"
     },
     {
       "id": "366954281336584200",
@@ -559,8 +559,8 @@
       "exclusiveSkillDesc": "和氏璧专属，战斗前2回合，提高自身20%会心（触发时兵刃伤害提高100%）和奇谋几率（触发时谋略伤害提高100%）",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955133008595971.png",
-      "localIcon": "/images/equipment/366954281336584200.png",
-      "localDetailImage": "/images/equipment-detail/366954281336584200.png"
+      "localIcon": "/images/equipment/he_shi_bi.png",
+      "localDetailImage": "/images/equipment-detail/he_shi_bi.png"
     },
     {
       "id": "366954281365944328",
@@ -572,8 +572,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955132031323141.png",
-      "localIcon": "/images/equipment/366954281365944328.png",
-      "localDetailImage": "/images/equipment-detail/366954281365944328.png"
+      "localIcon": "/images/equipment/wu_yue_zhen_xing_tu.png",
+      "localDetailImage": "/images/equipment-detail/wu_yue_zhen_xing_tu.png"
     },
     {
       "id": "366954281395304450",
@@ -585,8 +585,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955132270398470.png",
-      "localIcon": "/images/equipment/366954281395304450.png",
-      "localDetailImage": "/images/equipment-detail/366954281395304450.png"
+      "localIcon": "/images/equipment/san_huang_nei_wen.png",
+      "localDetailImage": "/images/equipment-detail/san_huang_nei_wen.png"
     },
     {
       "id": "366954281424664578",
@@ -598,8 +598,8 @@
       "exclusiveSkillDesc": "",
       "normalSkills": "学识 幸运 好学 刚体 暴躁 祈祷",
       "iconUrl": "http://image.aligames.com/s/y9s/g/2019/10/10/366955126113160195.png",
-      "localIcon": "/images/equipment/366954281424664578.png",
-      "localDetailImage": "/images/equipment-detail/366954281424664578.png"
+      "localIcon": "/images/equipment/chang_sheng_jing.png",
+      "localDetailImage": "/images/equipment-detail/chang_sheng_jing.png"
     },
     {
       "id": "785534886168162305",
@@ -611,8 +611,8 @@
       "exclusiveSkillDesc": "巾帼女衣专属，司马懿装备时，提高10%奇谋伤害，并使自身获得攻心的效果提高30%",
       "normalSkills": "祝福/荆棘/刚毅/躲闪/精神/忍让/沉重",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785535042196271113.jpg",
-      "localIcon": "/images/equipment/785534886168162305.png",
-      "localDetailImage": "/images/equipment-detail/785534886168162305.png"
+      "localIcon": "/images/equipment/jin_guo_nv_yi.png",
+      "localDetailImage": "/images/equipment-detail/jin_guo_nv_yi.png"
     },
     {
       "id": "785534886197522440",
@@ -624,8 +624,8 @@
       "exclusiveSkillDesc": "四轮车专属，诸葛亮装备时，自带战法的触发几率增加4%",
       "normalSkills": "忠诚/嘶风/踩踏/雄姿/倔强/迅疾/冲阵",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785535930201731076.jpg",
-      "localIcon": "/images/equipment/785534886197522440.png",
-      "localDetailImage": "/images/equipment-detail/785534886197522440.png"
+      "localIcon": "/images/equipment/si_lun_che.png",
+      "localDetailImage": "/images/equipment-detail/si_lun_che.png"
     },
     {
       "id": "785534886222688264",
@@ -637,8 +637,8 @@
       "exclusiveSkillDesc": "白羽扇专属，诸葛亮装备时，战斗首回合，我军群体受到谋略攻击的伤害降低7%（受智力影响）",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785536396679639047.jpg",
-      "localIcon": "/images/equipment/785534886222688264.png",
-      "localDetailImage": "/images/equipment-detail/785534886222688264.png"
+      "localIcon": "/images/equipment/bai_yu_shan.png",
+      "localDetailImage": "/images/equipment-detail/bai_yu_shan.png"
     },
     {
       "id": "785534886247854087",
@@ -650,8 +650,8 @@
       "exclusiveSkillDesc": "九节杖专属，张角装备时，自带战法发动时有70%几率会额外施放一次谋略攻击",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785536476912480259.jpg",
-      "localIcon": "/images/equipment/785534886247854087.png",
-      "localDetailImage": "/images/equipment-detail/785534886247854087.png"
+      "localIcon": "/images/equipment/jiu_jie_zhang.png",
+      "localDetailImage": "/images/equipment-detail/jiu_jie_zhang.png"
     },
     {
       "id": "785534886268825609",
@@ -663,8 +663,8 @@
       "exclusiveSkillDesc": "颂瑟专属，周瑜装备时，提高3%主动战法发动几率",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785536626762379268.jpg",
-      "localIcon": "/images/equipment/785534886268825609.png",
-      "localDetailImage": "/images/equipment-detail/785534886268825609.png"
+      "localIcon": "/images/equipment/song_se.png",
+      "localDetailImage": "/images/equipment-detail/song_se.png"
     },
     {
       "id": "785534886289797130",
@@ -676,8 +676,8 @@
       "exclusiveSkillDesc": "无",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785536727769608193.jpg",
-      "localIcon": "/images/equipment/785534886289797130.png",
-      "localDetailImage": "/images/equipment-detail/785534886289797130.png"
+      "localIcon": "/images/equipment/tie_ji_she_mao.png",
+      "localDetailImage": "/images/equipment-detail/tie_ji_she_mao.png"
     },
     {
       "id": "785534886314962944",
@@ -689,8 +689,8 @@
       "exclusiveSkillDesc": "月牙戟专属，张辽装备时，战斗前2回合，自身免疫缴械（无法进行普通攻击）状态",
       "normalSkills": "蛮力/石肤/幽影/符咒/平衡/妖气/凝神",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785536879221731336.jpg",
-      "localIcon": "/images/equipment/785534886314962944.png",
-      "localDetailImage": "/images/equipment-detail/785534886314962944.png"
+      "localIcon": "/images/equipment/yue_ya_ji.png",
+      "localDetailImage": "/images/equipment-detail/yue_ya_ji.png"
     },
     {
       "id": "785534886331740167",
@@ -702,8 +702,8 @@
       "exclusiveSkillDesc": "锦貂裘专属，貂蝉装备时，每回合有25%几率恢复一定兵力（回复率100%）",
       "normalSkills": "祝福/荆棘/刚毅/躲闪/精神/忍让/沉重",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785536981227204611.jpg",
-      "localIcon": "/images/equipment/785534886331740167.png",
-      "localDetailImage": "/images/equipment-detail/785534886331740167.png"
+      "localIcon": "/images/equipment/jin_diao_qiu.png",
+      "localDetailImage": "/images/equipment-detail/jin_diao_qiu.png"
     },
     {
       "id": "785534886352711684",
@@ -715,8 +715,8 @@
       "exclusiveSkillDesc": "文绣披专属，甘宁装备时，提高12%会心伤害",
       "normalSkills": "祝福/荆棘/刚毅/躲闪/精神/忍让/沉重",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785537140795305986.jpg",
-      "localIcon": "/images/equipment/785534886352711684.png",
-      "localDetailImage": "/images/equipment-detail/785534886352711684.png"
+      "localIcon": "/images/equipment/wen_xiu_pi.png",
+      "localDetailImage": "/images/equipment-detail/wen_xiu_pi.png"
     },
     {
       "id": "785534886373683202",
@@ -728,8 +728,8 @@
       "exclusiveSkillDesc": "行商白衣专属，吕蒙装备时，自带战法造成控制的概率提高6%，战斗第2回合，使敌军群体（1-2人）处于遇袭状态",
       "normalSkills": "祝福/荆棘/刚毅/躲闪/精神/忍让/沉重",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785537255907979267.jpg",
-      "localIcon": "/images/equipment/785534886373683202.png",
-      "localDetailImage": "/images/equipment-detail/785534886373683202.png"
+      "localIcon": "/images/equipment/xing_shang_bai_yi.png",
+      "localDetailImage": "/images/equipment-detail/xing_shang_bai_yi.png"
     },
     {
       "id": "785534886398849032",
@@ -741,8 +741,8 @@
       "exclusiveSkillDesc": "鎏金盔专属，司马懿装备时，战斗前4回合，受到伤害降低4%",
       "normalSkills": "祝福/荆棘/刚毅/躲闪/精神/忍让/沉重",
       "iconUrl": "https://cloud.lingxigames.com/2022/12/8/785537437315821569.jpg",
-      "localIcon": "/images/equipment/785534886398849032.png",
-      "localDetailImage": "/images/equipment-detail/785534886398849032.png"
+      "localIcon": "/images/equipment/liu_jin_kui.png",
+      "localDetailImage": "/images/equipment-detail/liu_jin_kui.png"
     }
   ]
 }
