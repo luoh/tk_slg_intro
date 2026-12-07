@@ -1,8 +1,6 @@
 import Link from "next/link";
-import { readdir } from "node:fs/promises";
-import path from "node:path";
 import { db } from "@/db";
-import { generals, tactics, equipment } from "@/db/schema";
+import { generals, tactics, equipment, teams } from "@/db/schema";
 import { sql } from "drizzle-orm";
 import { NAV } from "@/lib/nav";
 import { IconDownload, IconBook } from "@/components/icons";
@@ -10,23 +8,17 @@ import { IconDownload, IconBook } from "@/components/icons";
 export const dynamic = "force-dynamic";
 
 export default async function CoverPage() {
-  const [gCount, tCount, eCount, imageCounts] = await Promise.all([
+  const [gCount, tCount, eCount, teamCount] = await Promise.all([
     db.select({ n: sql<number>`count(*)` }).from(generals),
     db.select({ n: sql<number>`count(*)` }).from(tactics),
     db.select({ n: sql<number>`count(*)` }).from(equipment),
-    Promise.all(["portraits", "icons", "tactics", "equipment", "equipment-detail"].map(async (folder) => {
-      try {
-        return (await readdir(path.join(process.cwd(), "public/images", folder))).filter((file) => /\.(png|jpe?g|webp)$/i.test(file)).length;
-      } catch {
-        return 0;
-      }
-    })),
+    db.select({ n: sql<number>`count(*)` }).from(teams),
   ]);
   const stats = [
     { label: "五星武将", n: gCount[0].n, href: "/generals" },
     { label: "战法词条", n: tCount[0].n, href: "/tactics" },
     { label: "装备词条", n: eCount[0].n, href: "/equipment" },
-    { label: "本地图像", n: imageCounts.reduce((sum, count) => sum + count, 0), href: "/equipment" },
+    { label: "推荐队伍", n: teamCount[0].n, href: "/teams" },
   ];
 
   return (
