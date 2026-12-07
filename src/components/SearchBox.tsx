@@ -14,10 +14,7 @@ export function SearchBox() {
   const router = useRouter();
 
   useEffect(() => {
-    if (q.trim().length < 1) {
-      setHits(null);
-      return;
-    }
+    if (q.trim().length < 1) return;
     const t = setTimeout(async () => {
       try {
         const res = await fetch(`/api/search?q=${encodeURIComponent(q.trim())}`);
@@ -62,7 +59,13 @@ export function SearchBox() {
       <IconSearch width={14} height={14} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-faint" />
       <input
         value={q}
-        onChange={(e) => setQ(e.target.value)}
+        onChange={(e) => {
+          setQ(e.target.value);
+          if (!e.target.value.trim()) {
+            setHits(null);
+            setOpen(false);
+          }
+        }}
         onFocus={() => hits && hits.length > 0 && setOpen(true)}
         onKeyDown={(e) => {
           if (e.key === "Enter" && hits && hits.length > 0) go(hits[0]);
