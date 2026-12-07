@@ -31,7 +31,7 @@ const seasons = [
 ];
 
 try {
-  await pool.query("TRUNCATE generals, tactics, equipment, seasons RESTART IDENTITY CASCADE");
+  await pool.query("TRUNCATE generals, tactics, equipment, teams, seasons RESTART IDENTITY CASCADE");
   console.log("truncated");
 
   const g = data.generals.map((g, i) => ({ ...g, sortOrder: i }));
@@ -74,6 +74,21 @@ try {
     await pool.query(sql, params);
   }
   console.log("equipment:", e.length);
+
+  const teamData = JSON.parse(readFileSync("raw/data/teams.json", "utf8"));
+  const teams = teamData.teams;
+  for (let i = 0; i < teams.length; i += 50) {
+    const rows = teams.slice(i, i + 50).map((r) => [
+      r.id, r.name, r.tier, r.score, r.seasonCode, r.seasonName, r.faction, r.troop,
+      r.summary, JSON.stringify(r.members || []), r.sourceUrl, r.sortOrder,
+    ]);
+    const { sql, params } = multiInsert(
+      `INSERT INTO teams (id,name,tier,score,season_code,season_name,faction,troop,summary,members,source_url,sort_order) VALUES `,
+      rows
+    );
+    await pool.query(sql, params);
+  }
+  console.log("teams:", teams.length);
 
   for (const s of seasons) {
     await pool.query(

@@ -15,7 +15,7 @@ export default async function SeasonsPage() {
   return (
     <div className="fade-up">
       <header className="mb-8">
-        <p className="text-[11px] font-semibold tracking-[0.35em] text-cinnabar">卷四 · VOL.04</p>
+        <p className="text-[11px] font-semibold tracking-[0.35em] text-cinnabar">卷五 · VOL.05</p>
         <h1 className="mt-1 font-display text-2xl font-bold sm:text-3xl">三国志战略版 ｜ 赛季及剧本列表</h1>
         <p className="mt-1.5 text-[13px] text-ink-faint">
           常规赛季 / 争锋赛季的进程脉络，以及开放事件战法的经典剧本一览。

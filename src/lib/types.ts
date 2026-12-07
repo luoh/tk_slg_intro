@@ -60,6 +60,30 @@ export type Equipment = {
   iconUrl: string;
 };
 
+export type TeamTactic = { name: string; level: string };
+export type TeamMember = {
+  role: string;
+  name: string;
+  tactics: TeamTactic[];
+  alternative: string;
+  attribute: string;
+};
+
+export type Team = {
+  id: string;
+  name: string;
+  tier: string;
+  score: number;
+  seasonCode: string;
+  seasonName: string;
+  faction: string;
+  troop: string;
+  summary: string;
+  members: TeamMember[];
+  sourceUrl: string;
+  sortOrder: number;
+};
+
 export type SeasonRow = {
   id: number;
   code: string;

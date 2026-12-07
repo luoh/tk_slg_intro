@@ -7,13 +7,14 @@ export async function GET(req: Request) {
   const q = url.searchParams.get("q")?.trim();
   if (!q) return Response.json({ hits: [] });
 
-  const [gs, ts, es] = await Promise.all([
+  const [gs, ts, es, teams] = await Promise.all([
     db.query.generals.findMany(),
     db.query.tactics.findMany(),
     db.query.equipment.findMany(),
+    db.query.teams.findMany(),
   ]);
 
-  type Hit = { kind: "general" | "tactic" | "equipment"; id: string; name: string; sub: string };
+  type Hit = { kind: "general" | "tactic" | "equipment" | "team"; id: string; name: string; sub: string };
   const hits: Hit[] = [];
 
   for (const g of gs) {
@@ -37,6 +38,12 @@ export async function GET(req: Request) {
       e.normalSkills.includes(q)
     ) {
       hits.push({ kind: "equipment", id: e.id, name: e.name, sub: `${e.slot} · ${e.quality}` });
+    }
+  }
+
+  for (const team of teams) {
+    if (team.name.includes(q) || team.members.some((m) => m.name.includes(q) || m.tactics.some((t) => t.name.includes(q)))) {
+      hits.push({ kind: "team", id: team.id, name: team.name, sub: `${team.seasonCode} · ${team.tier} · ${team.score} 分` });
     }
   }
 

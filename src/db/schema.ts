@@ -6,6 +6,7 @@ import {
   jsonb,
   serial,
 } from "drizzle-orm/pg-core";
+import type { TeamMember } from "../lib/types";
 
 export const generals = pgTable("generals", {
   id: varchar("id", { length: 32 }).primaryKey(),
@@ -62,6 +63,21 @@ export const equipment = pgTable("equipment", {
   exclusiveSkillDesc: text("exclusive_skill_desc").notNull().default(""),
   normalSkills: text("normal_skills").notNull().default(""),
   iconUrl: text("icon_url").notNull().default(""),
+});
+
+export const teams = pgTable("teams", {
+  id: varchar("id", { length: 128 }).primaryKey(),
+  name: varchar("name", { length: 64 }).notNull(),
+  tier: varchar("tier", { length: 8 }).notNull().default(""),
+  score: integer("score").notNull().default(0),
+  seasonCode: varchar("season_code", { length: 24 }).notNull().default(""),
+  seasonName: varchar("season_name", { length: 64 }).notNull().default(""),
+  faction: varchar("faction", { length: 16 }).notNull().default(""),
+  troop: varchar("troop", { length: 8 }).notNull().default(""),
+  summary: text("summary").notNull().default(""),
+  members: jsonb("members").$type<TeamMember[]>().notNull().default([]),
+  sourceUrl: text("source_url").notNull().default(""),
+  sortOrder: integer("sort_order").notNull().default(0),
 });
 
 export const seasons = pgTable("seasons", {

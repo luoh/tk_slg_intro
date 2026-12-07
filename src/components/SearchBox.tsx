@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { IconSearch } from "@/components/icons";
 
-type Hit = { kind: "general" | "tactic" | "equipment"; id: string; name: string; sub: string };
+type Hit = { kind: "general" | "tactic" | "equipment" | "team"; id: string; name: string; sub: string };
 
 export function SearchBox() {
   const [q, setQ] = useState("");
@@ -45,11 +45,17 @@ export function SearchBox() {
     setOpen(false);
     setQ("");
     router.push(
-      h.kind === "general" ? `/generals/${h.id}` : h.kind === "tactic" ? `/tactics/${h.id}` : `/equipment/${h.id}`
+      h.kind === "general"
+        ? `/generals/${h.id}`
+        : h.kind === "tactic"
+          ? `/tactics/${h.id}`
+          : h.kind === "equipment"
+            ? `/equipment/${h.id}`
+            : `/teams/${h.id}`
     );
   };
 
-  const kindLabel: Record<Hit["kind"], string> = { general: "武将", tactic: "战法", equipment: "装备" };
+  const kindLabel: Record<Hit["kind"], string> = { general: "武将", tactic: "战法", equipment: "装备", team: "队伍" };
 
   return (
     <div ref={box} className="relative w-full max-w-xs">
@@ -62,7 +68,7 @@ export function SearchBox() {
           if (e.key === "Enter" && hits && hits.length > 0) go(hits[0]);
           if (e.key === "Escape") setOpen(false);
         }}
-        placeholder="搜索武将 / 战法 / 装备…"
+        placeholder="搜索武将 / 战法 / 装备 / 队伍…"
         className="w-full rounded-md border border-line bg-card py-1.5 pl-8 pr-3 text-[13px] outline-none transition-colors placeholder:text-ink-faint focus:border-cinnabar/50"
       />
       {open && hits && (

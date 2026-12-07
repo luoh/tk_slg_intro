@@ -1,22 +1,7 @@
 import type { Metadata } from "next";
-import { Noto_Sans_SC, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { Sidebar, MobileNav } from "@/components/Sidebar";
 import { SearchBox } from "@/components/SearchBox";
-
-const noto = Noto_Sans_SC({
-  subsets: ["latin"],
-  weight: ["400", "500", "700", "900"],
-  variable: "--font-noto",
-  display: "swap",
-});
-
-const grotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-grotesk",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "三国志·战略版 知识库",
@@ -26,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-CN" className={`${noto.variable} ${grotesk.variable}`}>
+    <html lang="zh-CN">
       <body className="paper-texture font-sans antialiased">
         <Sidebar />
         <div className="lg:pl-[272px]">
