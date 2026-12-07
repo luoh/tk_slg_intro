@@ -14,5 +14,5 @@ export const NAV: NavItem[] = [
   { href: "/tactics", label: "战法列表", sub: "209 条战法（含事件战法）", icon: IconScroll },
   { href: "/equipment", label: "装备库", sub: "装备图鉴 · 专属特技对比", icon: IconArmor },
   { href: "/teams", label: "推荐队伍", sub: "1,336 支赛季阵容", icon: IconUsers },
-  { href: "/seasons", label: "赛季及剧本列表", sub: "赛季进程与经典剧本", icon: IconFlag },
+  { href: "/seasons", label: "赛季及剧本列表", sub: "S1–S29 赛季与剧本", icon: IconFlag },
 ];

@@ -20,6 +20,12 @@ npx tsx scripts/sync-teams.mjs
 
 脚本会重新抓取列表与详情，写入 `raw/data/teams.json` 并更新 `teams` 表；也可先生成快照后用 `node scripts/seed.mjs` 完整重建本地数据库。
 
+## 赛季及剧本
+
+赛季与剧本数据来自[太空小孩的赛季及剧本列表](https://spacekid.notion.site/sgz-sj?v=77a5a6cfd92e482bb5f60f0782968563)，共 29 条（S1–S29），记录上线季、类型、新事件、武将战法预告、剧本介绍及在线状态，保存于 `raw/data/seasons.json`，由 `node scripts/seed.mjs` 写入 `seasons` 表。
+
+各赛季的新增武将、新传承战法、新事件及新事件战法离线保存于 `raw/data/season-changes.json`（共 74 位武将、36 条传承战法、29 条事件战法），页面直接读取该快照展示，无需联网。
+
 ## 更新装备数据
 
 配置好 `.env` 中的 `DATABASE_URL` 并启动 PostgreSQL 后，在项目根目录运行：

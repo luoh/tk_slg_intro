@@ -85,7 +85,11 @@ export const seasons = pgTable("seasons", {
   code: varchar("code", { length: 16 }).notNull(),
   name: varchar("name", { length: 48 }).notNull(),
   era: text("era").notNull().default(""),
-  kind: varchar("kind", { length: 16 }).notNull().default("赛季"),
+  kind: varchar("kind", { length: 32 }).notNull().default("赛季"),
+  newEvents: text("new_events").notNull().default(""),
+  previewUrl: text("preview_url").notNull().default(""),
+  introUrl: text("intro_url").notNull().default(""),
+  status: varchar("status", { length: 8 }).notNull().default(""),
   description: text("description").notNull().default(""),
   orderIndex: integer("order_index").notNull().default(0),
 });

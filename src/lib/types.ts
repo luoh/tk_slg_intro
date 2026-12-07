@@ -90,6 +90,10 @@ export type SeasonRow = {
   name: string;
   era: string;
   kind: string;
+  newEvents: string;
+  previewUrl: string;
+  introUrl: string;
+  status: string;
   description: string;
   orderIndex: number;
 };

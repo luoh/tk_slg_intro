@@ -1,0 +1,624 @@
+{
+  "source": "https://spacekid.notion.site/sgz-sj?v=77a5a6cfd92e482bb5f60f0782968563",
+  "seasons": [
+    {
+      "code": "S1",
+      "name": "英雄露颖",
+      "era": "2019 Q3",
+      "newGenerals": [],
+      "inheritedTactics": [],
+      "newEvents": [],
+      "eventTactics": [],
+      "previewUrl": "",
+      "introUrl": "",
+      "status": "在线"
+    },
+    {
+      "code": "S2",
+      "name": "英雄露颖",
+      "era": "2019 Q4",
+      "newGenerals": [
+        "张纮",
+        "张辽",
+        "张姬",
+        "孙尚香",
+        "司马懿",
+        "庞统",
+        "马云禄",
+        "陈宫"
+      ],
+      "inheritedTactics": [],
+      "newEvents": [],
+      "eventTactics": [],
+      "previewUrl": "",
+      "introUrl": "https://sgz.ejoy.com/m/s2/client",
+      "status": "在线"
+    },
+    {
+      "code": "S3",
+      "name": "英雄露颖",
+      "era": "2020 Q1",
+      "newGenerals": [
+        "贾诩",
+        "鲁肃",
+        "郝昭",
+        "蒋琬",
+        "凌统",
+        "木鹿大王"
+      ],
+      "inheritedTactics": [],
+      "newEvents": [],
+      "eventTactics": [],
+      "previewUrl": "",
+      "introUrl": "https://sgz.ejoy.com/m/s3/client",
+      "status": "下线"
+    },
+    {
+      "code": "S4",
+      "name": "群雄割据",
+      "era": "2020 Q2",
+      "newGenerals": [
+        "袁术",
+        "姜维",
+        "荀攸",
+        "严颜",
+        "周泰",
+        "陆抗",
+        "高览",
+        "张春华"
+      ],
+      "inheritedTactics": [],
+      "newEvents": [],
+      "eventTactics": [],
+      "previewUrl": "https://mp.weixin.qq.com/s/0V6Q_d5oqYUVwdjyd4xJew",
+      "introUrl": "https://sgz.lingxigames.com/sjjs1#/sjjs2",
+      "status": "在线"
+    },
+    {
+      "code": "S5",
+      "name": "天下争锋",
+      "era": "2020 Q3",
+      "newGenerals": [
+        "关银屏",
+        "SP袁绍",
+        "蔡邕"
+      ],
+      "inheritedTactics": [
+        "箕形阵",
+        "经术政要"
+      ],
+      "newEvents": [
+        "猛虎陨落",
+        "邺城之战"
+      ],
+      "eventTactics": [
+        "独行赴斗",
+        "婴城自守"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/OHfxVBbtx-zqpnGXFXLE9Q",
+      "introUrl": "https://sgz.lingxigames.com/sjjs1#/",
+      "status": "下线"
+    },
+    {
+      "code": "S6",
+      "name": "英雄露颖",
+      "era": "2020 Q4",
+      "newGenerals": [
+        "魏延",
+        "沮授"
+      ],
+      "inheritedTactics": [
+        "威谋靡亢"
+      ],
+      "newEvents": [
+        "草船借箭",
+        "官渡之战"
+      ],
+      "eventTactics": [
+        "草船借箭",
+        "武锋阵"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/iSzmsUoqV6gUCcVTBJZWGQ",
+      "introUrl": "https://sgz.lingxigames.com/sjjs1#/sjjs3",
+      "status": "在线"
+    },
+    {
+      "code": "S7",
+      "name": "赤壁之战",
+      "era": "2021 Q1",
+      "newGenerals": [
+        "SP诸葛亮",
+        "SP周瑜"
+      ],
+      "inheritedTactics": [
+        "焰逐风飞"
+      ],
+      "newEvents": [
+        "当阳桥",
+        "街亭之战"
+      ],
+      "eventTactics": [
+        "据水断桥",
+        "绝其汲道"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/HWF90mHc-IsmBMoxQORouw",
+      "introUrl": "https://sgz.lingxigames.com/cbjb2#/",
+      "status": "在线"
+    },
+    {
+      "code": "S8",
+      "name": "军争地利",
+      "era": "2021 Q2",
+      "newGenerals": [
+        "满宠",
+        "王双"
+      ],
+      "inheritedTactics": [
+        "破军威胜"
+      ],
+      "newEvents": [
+        "定军山之战",
+        "水淹下邳"
+      ],
+      "eventTactics": [
+        "击其惰归",
+        "决水溃城"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/Zr4QZ8ZGXVQn__o5v307aA",
+      "introUrl": "https://sgz.lingxigames.com/prism-kmy9d1s6#/",
+      "status": "在线"
+    },
+    {
+      "code": "S9",
+      "name": "兴师伐乱",
+      "era": "2021 Q3",
+      "newGenerals": [
+        "王元姬",
+        "SP朱儁"
+      ],
+      "inheritedTactics": [
+        "速乘其利"
+      ],
+      "newEvents": [
+        "神亭酣战"
+      ],
+      "eventTactics": [
+        "血刃争锋"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/qVEJ_iuCtvjHxqsT1L7BLg",
+      "introUrl": "https://sgz.lingxigames.com/sj8",
+      "status": "在线"
+    },
+    {
+      "code": "S10",
+      "name": "北定中原",
+      "era": "2021 Q4",
+      "newGenerals": [
+        "关兴",
+        "张苞"
+      ],
+      "inheritedTactics": [
+        "士争先赴"
+      ],
+      "newEvents": [
+        "界桥之战"
+      ],
+      "eventTactics": [
+        "形一阵"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/AyDYZ1R5qSIg9ixMCSHqxg",
+      "introUrl": "https://sgz.lingxigames.com/sj9",
+      "status": "在线"
+    },
+    {
+      "code": "S11",
+      "name": "官渡之战",
+      "era": "2022 Q1",
+      "newGenerals": [
+        "SP郭嘉",
+        "邹氏",
+        "许攸"
+      ],
+      "inheritedTactics": [
+        "先成其虑",
+        "定谋贵决"
+      ],
+      "newEvents": [
+        "千里走单骑"
+      ],
+      "eventTactics": [
+        "千里走单骑"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/HUTZUL9YWJ8z2wF1QAWBpQ",
+      "introUrl": "https://sgz.lingxigames.com/sj10",
+      "status": "在线"
+    },
+    {
+      "code": "S12",
+      "name": "王师秉节",
+      "era": "2022 Q2",
+      "newGenerals": [
+        "SP吕蒙",
+        "董白"
+      ],
+      "inheritedTactics": [
+        "益其金鼓"
+      ],
+      "newEvents": [
+        "袁术称帝"
+      ],
+      "eventTactics": [
+        "众动万计"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/trXYguPmLEVEw2rP7JKFmA",
+      "introUrl": "https://sgz.lingxigames.com/sj11",
+      "status": "下线"
+    },
+    {
+      "code": "S13",
+      "name": "英雄集结",
+      "era": "2022 Q3",
+      "newGenerals": [
+        "SP荀彧",
+        "张让"
+      ],
+      "inheritedTactics": [
+        "竭力佐谋"
+      ],
+      "newEvents": [
+        "煮酒论英雄"
+      ],
+      "eventTactics": [
+        "潜龙阵"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/PIipyvv4UUFQ7GsHoE1k5g",
+      "introUrl": "https://sgz.lingxigames.com/sj12",
+      "status": "在线"
+    },
+    {
+      "code": "S14",
+      "name": "兵战四时",
+      "era": "2022 Q4",
+      "newGenerals": [
+        "朵思大王",
+        "伊籍"
+      ],
+      "inheritedTactics": [
+        "临机制胜"
+      ],
+      "newEvents": [
+        "劫法场"
+      ],
+      "eventTactics": [
+        "掣刀斫敌"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/rZinf_CZRSYvFxf2B0__4Q",
+      "introUrl": "https://sgz.lingxigames.com/sj13",
+      "status": "在线"
+    },
+    {
+      "code": "S15",
+      "name": "襄樊之战",
+      "era": "2023 Q1",
+      "newGenerals": [
+        "SP关羽",
+        "SP庞德",
+        "马忠"
+      ],
+      "inheritedTactics": [
+        "忠勇义烈",
+        "锋芒毕露"
+      ],
+      "newEvents": [
+        "水淹七军"
+      ],
+      "eventTactics": [
+        "非攻制胜"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/yNbZ_oYHVcHiQTIYFU22pQ",
+      "introUrl": "https://sgz.lingxigames.com/sj14",
+      "status": "在线"
+    },
+    {
+      "code": "S16",
+      "name": "云起龙襄",
+      "era": "2023 Q2",
+      "newGenerals": [
+        "SP刘晔",
+        "诸葛恪"
+      ],
+      "inheritedTactics": [
+        "因利制权"
+      ],
+      "newEvents": [
+        "钟会之乱"
+      ],
+      "eventTactics": [
+        "临锋决敌"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/StZXy4mct5yzqGUfS4DMWw",
+      "introUrl": "https://sgz.lingxigames.com/sj15",
+      "status": "下线"
+    },
+    {
+      "code": "S17",
+      "name": "天师举义",
+      "era": "2023 Q3",
+      "newGenerals": [
+        "SP皇甫嵩",
+        "SP张宝",
+        "SP张梁"
+      ],
+      "inheritedTactics": [
+        "整军经武",
+        "疾风骤雨"
+      ],
+      "newEvents": [
+        "于吉请雨"
+      ],
+      "eventTactics": [
+        "众望所归"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/neVNpC2Zarc2ax19rQK9TA",
+      "introUrl": "https://sgz.lingxigames.com/sj16",
+      "status": "在线"
+    },
+    {
+      "code": "S18",
+      "name": "陈仓之战",
+      "era": "2023 Q4",
+      "newGenerals": [
+        "SP曹真",
+        "麹义"
+      ],
+      "inheritedTactics": [
+        "上兵伐谋"
+      ],
+      "newEvents": [
+        "凤仪亭"
+      ],
+      "eventTactics": [
+        "梳妆掷戟"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/0mVUMGhktTBuFfpHTKqkHQ",
+      "introUrl": "https://sgz.lingxigames.com/sj17",
+      "status": "在线"
+    },
+    {
+      "code": "S19",
+      "name": "潼关之战",
+      "era": "2024 Q1",
+      "newGenerals": [
+        "SP马超",
+        "SP许褚",
+        "王异"
+      ],
+      "inheritedTactics": [
+        "万军夺帅",
+        "臻于至善"
+      ],
+      "newEvents": [
+        "割须弃袍"
+      ],
+      "eventTactics": [
+        "临危救主"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/kLoC_d5DJIAqUcMWncuxIA",
+      "introUrl": "https://sgz.lingxigames.com/sj18",
+      "status": "在线"
+    },
+    {
+      "code": "S20",
+      "name": "奇兵八阵",
+      "era": "2024 Q2",
+      "newGenerals": [
+        "SP黄月英"
+      ],
+      "inheritedTactics": [
+        "功不唐捐"
+      ],
+      "newEvents": [
+        "八阵图"
+      ],
+      "eventTactics": [
+        "众志成城"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/0sPPQqmlb6yUXsW0HCvHjg",
+      "introUrl": "https://sgz.lingxigames.com/sj19",
+      "status": "在线"
+    },
+    {
+      "code": "S21",
+      "name": "乱世烽烟",
+      "era": "2024 Q3",
+      "newGenerals": [
+        "SP孙坚",
+        "马钧"
+      ],
+      "inheritedTactics": [
+        "赴汤蹈火",
+        "别具匠心"
+      ],
+      "newEvents": [
+        "三分天下"
+      ],
+      "eventTactics": [
+        "知己知彼"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/0sPPQqmlb6yUXsW0HCvHjg",
+      "introUrl": "https://sgz.lingxigames.com/sj20",
+      "status": "在线"
+    },
+    {
+      "code": "S22",
+      "name": "兖州之战",
+      "era": "2024 Q4",
+      "newGenerals": [
+        "SP典韦",
+        "马岱"
+      ],
+      "inheritedTactics": [
+        "以寡敌众",
+        "移花接木"
+      ],
+      "newEvents": [
+        "诈计脱险"
+      ],
+      "eventTactics": [
+        "灵机一动"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/XKArgYFJkoMwjCbOlatsvQ",
+      "introUrl": "https://sgz.lingxigames.com/sj21",
+      "status": "在线"
+    },
+    {
+      "code": "S23",
+      "name": "定军山之战",
+      "era": "2025 Q1",
+      "newGenerals": [
+        "SP法正",
+        "SP黄忠"
+      ],
+      "inheritedTactics": [
+        "鱼鳞阵"
+      ],
+      "newEvents": [
+        "阵斩夏侯渊"
+      ],
+      "eventTactics": [
+        "蓄势待发"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/zxGYteoAq5JJIoWK6cm4aQ",
+      "introUrl": "https://sgz.lingxigames.com/sj22",
+      "status": "在线"
+    },
+    {
+      "code": "S24",
+      "name": "霸王讨逆",
+      "era": "2025 Q2",
+      "newGenerals": [
+        "SP步练师"
+      ],
+      "inheritedTactics": [
+        "深谋远虑"
+      ],
+      "newEvents": [
+        "孙策遇刺"
+      ],
+      "eventTactics": [
+        "摧锋断刃"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/qWJvmsw9uWQHtCFCJlJ38A",
+      "introUrl": "https://sgz.lingxigames.com/sj23",
+      "status": "在线"
+    },
+    {
+      "code": "S25",
+      "name": "长安之乱",
+      "era": "2025 Q3",
+      "newGenerals": [
+        "SP貂蝉",
+        "SP董卓"
+      ],
+      "inheritedTactics": [
+        "韬心惑敌",
+        "刚柔并济"
+      ],
+      "newEvents": [
+        "挟天子令诸侯"
+      ],
+      "eventTactics": [
+        "勠力同心"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/Rbj3ZiSGtmIaMjhybhSQMg",
+      "introUrl": "https://sgz.lingxigames.com/sj24",
+      "status": "在线"
+    },
+    {
+      "code": "S26",
+      "name": "英雄命世",
+      "era": "2025 Q4",
+      "newGenerals": [
+        "SP乐进",
+        "SP卢植"
+      ],
+      "inheritedTactics": [
+        "止戈为武",
+        "雁行阵"
+      ],
+      "newEvents": [
+        "南郡之战"
+      ],
+      "eventTactics": [
+        "深藏若虚"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/DZBZuaozwSg5BT7_FwALJA",
+      "introUrl": "https://sgz.lingxigames.com/sj25-test",
+      "status": "在线"
+    },
+    {
+      "code": "S27",
+      "name": "汉焰长明",
+      "era": "2026 Q1",
+      "newGenerals": [
+        "SP曹操",
+        "何氏"
+      ],
+      "inheritedTactics": [
+        "藏器待时",
+        "绝计折谋"
+      ],
+      "newEvents": [
+        "桃园结义"
+      ],
+      "eventTactics": [
+        "桃园结义"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/n7bLIEhKEz2Aa3fqcx2_hg",
+      "introUrl": "https://sgz.lingxigames.com/sj26-test",
+      "status": "在线"
+    },
+    {
+      "code": "S28",
+      "name": "九州兵兴",
+      "era": "2026 Q2",
+      "newGenerals": [
+        "刘焉"
+      ],
+      "inheritedTactics": [
+        "鉴时审势"
+      ],
+      "newEvents": [
+        "十八路诸侯"
+      ],
+      "eventTactics": [
+        "守望相助"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/E1AjxSeKmTpStKGllEoXmQ",
+      "introUrl": "https://sgz.lingxigames.com/sj27-intro/index",
+      "status": "在线"
+    },
+    {
+      "code": "S29",
+      "name": "争洛阳",
+      "era": "2026 Q3",
+      "newGenerals": [
+        "SP公孙瓒",
+        "SP潘凤"
+      ],
+      "inheritedTactics": [
+        "不战蚀谋",
+        "先驱陷阵"
+      ],
+      "newEvents": [
+        "温酒斩华雄"
+      ],
+      "eventTactics": [
+        "斩将搴旗"
+      ],
+      "previewUrl": "https://mp.weixin.qq.com/s/mWYws_kWhQXBdd_UerwKvw",
+      "introUrl": "https://sgz.lingxigames.com/sj28-test",
+      "status": "在线"
+    }
+  ]
+}
