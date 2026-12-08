@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 import type { Tactic } from "@/lib/types";
 import { localTacticIcon } from "@/lib/types";
@@ -23,6 +24,7 @@ export function TacticListClient({
   tactics: Tactic[];
   generalIndex: Record<string, string>;
 }) {
+  const router = useRouter();
   const [type, setType] = useState("全部");
   const [source, setSource] = useState("全部");
   const [q, setQ] = useState("");
@@ -97,9 +99,17 @@ export function TacticListClient({
         <ul className="space-y-2.5">
           {filtered.map((t) => (
             <li key={t.id}>
-              <Link
-                href={`/tactics/${t.id}`}
-                className="ink-card group flex items-start gap-3.5 rounded-lg p-3.5 transition-all hover:-translate-y-px hover:border-cinnabar/45"
+              <div
+                role="link"
+                tabIndex={0}
+                onClick={() => router.push(`/tactics/${t.id}`)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    router.push(`/tactics/${t.id}`);
+                  }
+                }}
+                className="ink-card group flex cursor-pointer items-start gap-3.5 rounded-lg p-3.5 transition-all hover:-translate-y-px hover:border-cinnabar/45"
               >
                 <span className="mt-0.5 grid size-11 shrink-0 place-items-center overflow-hidden rounded-md border border-line bg-paper-deep">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -142,7 +152,7 @@ export function TacticListClient({
                     )}
                   </span>
                 </span>
-              </Link>
+              </div>
             </li>
           ))}
         </ul>
